@@ -17,6 +17,7 @@
 |   title     |  string    | not null |
 | description |  string    | not null|
 | userId      |  integer   | not null, foreign Key |
+| clipUrl      |  string   | not null|
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
