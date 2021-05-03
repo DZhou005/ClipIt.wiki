@@ -1,12 +1,12 @@
 #MVP List
 ClipIt is a website to upload a quick clip of your gaming highlights. 
 
-#1. Create a new account and login
+# 1. Create a new account and login
 * Users can login, logout, and signup
 * When the user is logged in, the user should be able to see the main feed
 ***
 
-#2. Uploading clips
+# 2. Uploading clips
 * Users should be able to upload clips onto their profile
 * The uploaded clips should be populating onto the main feed
 ***
@@ -16,6 +16,6 @@ ClipIt is a website to upload a quick clip of your gaming highlights.
 * All users can see the likes
 
 ***
-#4.Comments
+# 4.Comments
 * Logged in users should be able to comment on a post
 * The user who commented should be able to edit or delete their comment
