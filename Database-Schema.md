@@ -27,7 +27,7 @@
 |     id      |  integer   | not null, primary key     |
 | description |  string    | not null|
 | userId      |  integer   | not null, foreign Key |
-| questionId | integer | not null, foreign Key |
+| clipId | integer | not null, foreign Key |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
@@ -36,7 +36,7 @@
 | __Column Name__ | __Data type__ | __Details__ |
 |-------------|------------|------------|
 |     id      |  integer   | not null, primary key     |
-| answerId |  integer | not null, foreign key|
+| clipId |  integer | not null, foreign key|
 | userId | integer | not null, foreign Key |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
